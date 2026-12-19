@@ -10,10 +10,10 @@ I'm building my first project - Vehicle Tracking Management System ,Portfolio
 - HTML , CSS , JAVASCRIPT
 - MySQL
 
-### Kaise chalaye
+### How to run
 1. pip install flask
 2. pip install mysql-connector
-3. Open the Browser
+3. Python app.py
 
 From  Patna , Bihar
 
