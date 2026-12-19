@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi , I'm Medha
 
-<!--
-**MEDHA-TIWARY/Medha-Tiwary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning python , Flask , HTML , CSS , JAVASCRIPT , core java , MYSQL
 
-Here are some ideas to get you started:
+I'm building my first project - Vehicle Tracking Management System ,Portfolio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech stack
+-Python 
+-Flask
+- HTML , CSS , JAVASCRIPT
+- MySQL
+
+### Kaise chalaye
+1. pip install flask
+2. pip install mysql-connector
+3. Open the Browser
+
+From  Patna , Bihar
+
+Goal : To get my first Internship / Job in web Development
+
+
