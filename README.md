@@ -1,22 +1,40 @@
-## Hi , I'm Medha
+Hi, I'm Medha Kumari 👋
 
-I'm learning python , Flask , HTML , CSS , JAVASCRIPT , core java , MYSQL
+Python Developer | MCA Graduate | Web Development Enthusiast
 
-I'm building my first project - Vehicle Tracking Management System ,Portfolio
+I am an MCA graduate and an aspiring Python Developer. I enjoy building web applications and learning new technologies. I have hands-on experience in Python, Flask, MySQL and Frontend Development.
 
-### Tech stack
--Python 
--Flask
-- HTML , CSS , JAVASCRIPT
+💻 Technical Skills
+
+- Python
+- Flask
 - MySQL
-
-### How to run
-1. pip install flask
-2. pip install mysql-connector
-3. Python app.py
-
-From  Patna , Bihar
-
-Goal : To get my first Internship / Job in web Development
+- HTML5
+- CSS3
+- JavaScript
 
 
+📚 Currently Learning
+
+- Python Full Stack Development
+- Flask Web Development
+- REST API Development
+- Data Analysis
+- Database Management
+- Git and GitHub
+- AI/ML Basics
+
+🚀 Projects
+
+- To-Do List Application: A task management web application using Python, Flask and MySQL.
+- Vehicle Tracking Management System: A web-based vehicle tracking application.
+
+
+🎯 Career Goal
+
+Looking for an opportunity as a Python Developer where I can improve my technical skills, work on real-world projects and grow as a Software Developer.
+
+🤝 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/medha-kumari-12747919a
+- GitHub: https://github.com/MEDHA-TIWARY
