@@ -16,8 +16,6 @@ I am an MCA graduate and an aspiring Python Developer. I enjoy building web appl
 
 📚 Currently Learning
 
-- Python Full Stack Development
-- Flask Web Development
 - REST API Development
 - Data Analysis
 - Database Management
